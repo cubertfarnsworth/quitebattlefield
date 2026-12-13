@@ -49,18 +49,6 @@ Herausfordernd / Benutzerdefiniert). Im manuellen Modus stellt die Lehrkraft all
 
 Tasten: **Leertaste** Pause/Weiter (manueller Modus) · **Enter** Hauptaktion · **S** Einstellungen · **M** Mikrofon-Diagnose · **D** Debug (Ruhezeit ×10).
 
-## Veröffentlichen mit GitHub Pages (kostenlos, ohne Programmierkenntnisse)
-
-1. Auf <https://github.com> anmelden und oben rechts **New repository** wählen. Name z. B. `die-stille-armee`, **Public**, anlegen.
-2. Auf der Seite des neuen Repositorys **uploading an existing file** wählen und **den gesamten Inhalt dieses Ordners**
-   hineinziehen (`index.html`, `README.md`, `LICENSE`, `ASSETS.md`, `.gitignore`, `.nojekyll`, `package.json`, Ordner `tests` und `extras`).
-   Die Datei `index.html` muss direkt im Hauptverzeichnis liegen. Mit **Commit changes** bestätigen.
-3. **Settings → Pages**: unter *Build and deployment* bei *Source* **Deploy from a branch** wählen, Branch **main**,
-   Ordner **/ (root)**, **Save**.
-4. Nach ein bis zwei Minuten ist das Spiel erreichbar unter
-   `https://BENUTZERNAME.github.io/die-stille-armee/` – diese Adresse in Safari auf dem iPad öffnen.
-5. In der Datei `LICENSE` steht `DEIN NAME` – bitte durch den eigenen Namen ersetzen.
-
 Das Mikrofon funktioniert nur über **HTTPS** (GitHub Pages ist automatisch HTTPS) oder lokal über `localhost`.
 Optional kann auf dem iPad über *Teilen → Zum Home-Bildschirm* eine Verknüpfung angelegt werden – das ist nicht nötig.
 
